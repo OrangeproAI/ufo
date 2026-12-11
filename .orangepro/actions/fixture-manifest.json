@@ -1,0 +1,44 @@
+{
+  "schema": "orangepro.fixture_manifest.v1",
+  "source": {
+    "merged_sha": "5cd9e676711af3f4e4b5398ddf6ca8d52c1c7e1f"
+  },
+  "environment": {
+    "image": "node@sha256:c3de60bf2f9dd0ac6370e6117950ff62d6e339527e7472301c9c78a017978392",
+    "platform": "linux/arm64",
+    "node": "v22.23.3"
+  },
+  "limits": {
+    "memory": "4g",
+    "cpus": 4,
+    "processes": 512,
+    "container_deadline_seconds": 600
+  },
+  "dependencies": {},
+  "commands": {
+    "install": [
+      "pnpm",
+      "install",
+      "--frozen-lockfile"
+    ],
+    "full_suite_expanded": [
+      "vitest",
+      "run",
+      "--typecheck"
+    ]
+  },
+  "baseline": {
+    "passing": 489,
+    "failing": 0,
+    "pending": 0
+  },
+  "allowed_patch_paths": {
+    "patterns": [
+      "test/*.test.ts"
+    ],
+    "never": [
+      "src/**",
+      "package.json"
+    ]
+  }
+}

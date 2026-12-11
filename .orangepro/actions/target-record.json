@@ -1,0 +1,63 @@
+{
+  "version": "orangepro.target_record.v1",
+  "identity": {
+    "merged_commit": "5cd9e676711af3f4e4b5398ddf6ca8d52c1c7e1f",
+    "package_root": "",
+    "file": "src/utils.ts",
+    "symbol_id": "sym:src/utils.ts#withoutBase",
+    "name": "withoutBase",
+    "fn_kind": "declaration",
+    "statement": {
+      "lines": {
+        "start": 318,
+        "end": 335
+      },
+      "bytes": {
+        "start": 7361,
+        "end": 8008
+      }
+    },
+    "function": {
+      "lines": {
+        "start": 318,
+        "end": 335
+      },
+      "bytes": {
+        "start": 7361,
+        "end": 8008
+      }
+    },
+    "body": {
+      "lines": {
+        "start": 318,
+        "end": 335
+      },
+      "bytes": {
+        "start": 7418,
+        "end": 8008
+      }
+    },
+    "file_sha256": "bced262a057669ad04a2f4f6cb47439dbe3851f7c9db0f9b965ac7a004047933",
+    "function_sha256": "0c130a978682dad1bf8a1fcb49d0166240492bb00f6215613950c135fa006f5b",
+    "mutation_route": "position",
+    "declared_name": "withoutBase"
+  },
+  "selection": {
+    "base_commit": "a7b94e69ff6159de8ddfd4940c90db4708c0d67e",
+    "mode": "first_parent",
+    "blocks": [
+      {
+        "file": "src/utils.ts",
+        "new_start": 331,
+        "new_count": 4,
+        "old_start": 331,
+        "old_count": 2
+      }
+    ],
+    "reason": "text_changed",
+    "rank": 24,
+    "uncertainty": [],
+    "text_changed": true,
+    "change_kind": "text_not_classified"
+  }
+}

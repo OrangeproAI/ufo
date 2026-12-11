@@ -1,0 +1,29 @@
+{
+  "location": {
+    "version": "orangepro.location.v1",
+    "file": "src/utils.ts",
+    "file_sha256": "bced262a057669ad04a2f4f6cb47439dbe3851f7c9db0f9b965ac7a004047933",
+    "route": "position",
+    "name": "withoutBase",
+    "statement": {
+      "start": 7361,
+      "end": 8008
+    },
+    "function": {
+      "start": 7361,
+      "end": 8008
+    },
+    "function_sha256": "0c130a978682dad1bf8a1fcb49d0166240492bb00f6215613950c135fa006f5b",
+    "body": {
+      "start": 7418,
+      "end": 8008
+    },
+    "edit": {
+      "start": 7962,
+      "end": 7981,
+      "original_sha256": "7c2d0eb1bb47b1d2cb46b4f4de079675f76885a506426efaa61359f802f1106c",
+      "replacement": "replace(/^\\//, \"\")"
+    }
+  },
+  "original_text": "replace(/^\\/+/, \"\")"
+}

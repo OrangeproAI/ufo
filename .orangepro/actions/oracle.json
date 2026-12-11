@@ -1,0 +1,36 @@
+{
+  "version": "orangepro.oracle.v1",
+  "target_record_sha256": "36fbf6dc23043e4848d8669bc955c7444a08499bd5db01c0bdcde4faa417a99d",
+  "symbol_id": "sym:src/utils.ts#withoutBase",
+  "behavior": "withoutBase collapses the slashes that follow the base, so the result is never a protocol-relative URL.",
+  "entry_point": "withoutBase(input, base) exported by the package",
+  "inputs": "withoutBase(\"/legacy//evil.com\", \"/legacy\")",
+  "expected": "\"/evil.com\"",
+  "excluded_inputs": "inputs outside the one named",
+  "why_observable": "the returned value is what a caller reads",
+  "basis": [
+    {
+      "kind": "current_behavior",
+      "ref": "commit 5cd9e676711a",
+      "note": "\"/evil.com\""
+    }
+  ],
+  "witness": {
+    "file": "witness.mjs",
+    "sha256": "15496b3113f7a97f206a9bb694289af4c72c8e03473ab9511a80fe5dee347bde",
+    "input": "withoutBase(\"/legacy//evil.com\", \"/legacy\")"
+  },
+  "assisted": {
+    "flag": true,
+    "visible_before": [
+      "the merged change and its own test",
+      "control, written after seeing the outcome: an earlier unapproved run of this same fault by lane B"
+    ]
+  },
+  "approval": {
+    "status": "approved",
+    "by": "the owner",
+    "at": "2026-11-24",
+    "where": "lane B session, as a control only: never a finding or a fair test, kept out of any report section about gaps"
+  }
+}

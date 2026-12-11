@@ -1,0 +1,14 @@
+{
+  "managed_by": "OrangePro",
+  "note": "Written by opro install-github-action. Each file's sha256 as written; a file that no longer matches is yours, and OrangePro will not overwrite or remove it.",
+  "files": {
+    ".orangepro/actions/.gitignore": "63fbe9a377c9f9597ab7b413ee020d6b9720e3ce0d9e85ede6dea7cb249cddf0",
+    ".orangepro/actions/fault-edit.json": "4f07ce6aaa3a74ccfe63cd6a2a7ecdae7f22864a9167b3c506d0b9bd3cdc621c",
+    ".orangepro/actions/fixture-manifest.json": "5fec442d11061c45172e1dbcd1ab9cecbd18060d0d55171005a7325740bd7caa",
+    ".orangepro/actions/oracle.json": "0db4a5dcc6c8008c0f00a11f40fde64be84bbcbebc72cbf2112c82fe2fbc3f54",
+    ".orangepro/actions/profile.json": "9ba341a7656e51dc26556fc266c5b3851caa2b2b73468398cb8fe75d4516cbca",
+    ".orangepro/actions/target-record.json": "ae008445376589cc32f9959e9c886e10e316c54f4213d3792bdd8ee410097404",
+    ".orangepro/actions/witness.mjs": "15496b3113f7a97f206a9bb694289af4c72c8e03473ab9511a80fe5dee347bde"
+  },
+  "sha256": "ec8d6f5f1fbcf01d124ce212112fd8065413611c0214f5a79402e03f72166ad1"
+}
