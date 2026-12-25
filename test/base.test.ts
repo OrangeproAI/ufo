@@ -36,6 +36,10 @@ describe("withBase", () => {
       expect(withBase(t.input, t.base)).toBe(t.out);
     });
   }
+
+  test("keeps an input that is the base followed by a query string", () => {
+    expect(withBase("/api?test", "/api")).toBe("/api?test");
+  });
 });
 
 describe("withoutBase", () => {
